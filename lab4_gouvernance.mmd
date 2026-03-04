@@ -1,0 +1,12 @@
+flowchart TD
+    A[Goal: Rédiger une note sur l'énergie verte] --> B[Planner: plan = Collecte -> Synthèse -> Validation]
+    B --> C[LangGraph State: collecte]
+    C --> D[CrewAI Role: Collector]
+    D --> E[State Update: collected_data]
+    E --> F[LangGraph State: synthese]
+    F --> G[CrewAI Role: Writer]
+    G --> H[State Update: summary]
+    H --> I[LangGraph State: validation]
+    I --> J[CrewAI Role: Validator]
+    J --> K[State Update: validation + history]
+    K --> L[END: Note de synthèse validée]

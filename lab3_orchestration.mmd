@@ -1,0 +1,9 @@
+flowchart TD
+    A[Utilisateur: Demande d'analyse] --> B[RAG Node: Requête vers LlamaIndex]
+    B --> C[Index vectoriel sur corpus local]
+    C --> D[Contexte pertinent récupéré]
+    D --> E[Agent 1 - Researcher CrewAI]
+    E --> F[Insights structurés]
+    F --> G[Agent 2 - Writer CrewAI]
+    G --> H[Synthèse finale + recommandations]
+    H --> I[Réponse livrée à l'utilisateur]
